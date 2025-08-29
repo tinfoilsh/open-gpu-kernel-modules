@@ -7024,6 +7024,7 @@ compile_test() {
             # This functionality is needed when crypto_akcipher_verify is not present.
             #
             CODE="
+            #include <linux/math.h>
             #include <crypto/internal/ecc.h>
             void conftest_ecc_digits_from_bytes(void) {
                 (void)ecc_digits_from_bytes;
