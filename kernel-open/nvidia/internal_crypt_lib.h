@@ -85,6 +85,10 @@
 #endif
 
 #else
+
+// Error out if no LKCA
+#error "USE_LKCA is not defined"
+
 // Just stub everything out
 struct shash_desc;
 struct crypto_shash;
